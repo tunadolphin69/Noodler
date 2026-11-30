@@ -15,6 +15,14 @@ Every strip filed here has been posted on the account. Nothing goes up before it
 | [058](strips/058-the-first-defense/) | Origin Log, Part 5: The First Defense | 2026-11-29 |
 | [059](strips/059-the-jurisdiction/) | Origin Log, Part 6: The Jurisdiction | 2026-11-29 |
 
+## Request Log
+
+Strips written from requests tagged to the account, in the order posted.
+
+| Strip | Title | Posted |
+| --- | --- | --- |
+| [060](strips/060-the-walkies/) | Request Log 001: The Walkies | 2026-11-30 |
+
 ## Request a strip
 
 Tag [@Pool_Noodler](https://x.com/Pool_Noodler) on X with your driveway incident. Requests are logged, checked against the guardrails, and — if they pass — written up and posted on the account. Posted strips are then filed here.
