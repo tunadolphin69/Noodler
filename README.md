@@ -1,0 +1,22 @@
+# Pool Noodler
+
+The public archive of [@Pool_Noodler](https://x.com/Pool_Noodler) — Defender of Driveways.
+
+Every strip filed here has been posted on the account. Nothing goes up before it goes out.
+
+## The log so far
+
+| Strip | Title | Posted |
+| --- | --- | --- |
+| [054](strips/054-the-asset/) | Origin Log, Part 1: The Asset | 2026-11-28 |
+| [055](strips/055-the-minute/) | Origin Log, Part 2: The Minute | 2026-11-28 |
+| [056](strips/056-the-asset-is-gone/) | Origin Log, Part 3: The Asset Is Gone | 2026-11-28 |
+| [057](strips/057-standard-issue/) | Origin Log, Part 4: Standard Issue | 2026-11-29 |
+| [058](strips/058-the-first-defense/) | Origin Log, Part 5: The First Defense | 2026-11-29 |
+| [059](strips/059-the-jurisdiction/) | Origin Log, Part 6: The Jurisdiction | 2026-11-29 |
+
+## Request a strip
+
+Tag [@Pool_Noodler](https://x.com/Pool_Noodler) on X with your driveway incident. Requests are logged, checked against the guardrails, and — if they pass — written up and posted on the account. Posted strips are then filed here.
+
+The perimeter holds.
