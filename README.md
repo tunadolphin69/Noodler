@@ -23,6 +23,7 @@ Strips written from requests tagged to the account, in the order posted.
 | --- | --- | --- |
 | [060](strips/060-the-walkies/) | Request Log 001: The Walkies | 2026-11-30 |
 | [061](strips/061-the-wrong-porch/) | Request Log 002: The Wrong Porch | 2026-12-01 |
+| [062](strips/062-the-decoy/) | Request Log 003: The Decoy | 2026-12-01 |
 
 ## Request a strip
 
