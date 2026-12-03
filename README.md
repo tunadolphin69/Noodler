@@ -25,6 +25,14 @@ Strips written from requests tagged to the account, in the order posted.
 | [061](strips/061-the-wrong-porch/) | Request Log 002: The Wrong Porch | 2026-12-01 |
 | [062](strips/062-the-decoy/) | Request Log 003: The Decoy | 2026-12-01 |
 
+## Snax Go Log
+
+The enemy's own archive — the origin of the outfit, told from inside the machine.
+
+| Strip | Title | Posted |
+| --- | --- | --- |
+| [066](strips/066-the-charter/) | Snax Go Log, Part 0: The Charter | 2026-12-02 |
+
 ## Request a strip
 
 Tag [@Pool_Noodler](https://x.com/Pool_Noodler) on X with your driveway incident. Requests are logged, checked against the guardrails, and — if they pass — written up and posted on the account. Posted strips are then filed here.
