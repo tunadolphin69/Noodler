@@ -2,7 +2,8 @@
 
 ![Strip 067, as posted](strip.png)
 
-- **Posted:** 2026-12-03 (posting by Grok; link to be added)
+- **Posted:** 2026-12-03
+- **Post:** https://x.com/Pool_Noodler/status/2128562012313817094
 - **Post copy:** REQUEST LOG 004: THE PASSENGER / 0652 HOURS. A RETURN IS COLLECTED WITH A PASSENGER. / Projected journey: 600 miles. Actual journey: eleven feet. The return was refused. The passenger was not. / Filed by @YouCrum.
 - **Request:** [@YouCrum](https://x.com/YouCrum) forwarded a Dexerto post — a cat named Blueberry sneaked into his owner's return box and was shipped nearly 600 miles before courier workers found him. Logged and passed the guardrails (scrubbed). The strip catches the incident at the driveway stage: the trip never happens. The passenger disembarks via standard issue and is returned to his own address. A life jacket is issued. The fit is not discussed.
 
