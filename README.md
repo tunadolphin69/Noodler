@@ -25,6 +25,7 @@ Strips written from requests tagged to the account, in the order posted.
 | [061](strips/061-the-wrong-porch/) | Request Log 002: The Wrong Porch | 2026-12-01 |
 | [062](strips/062-the-decoy/) | Request Log 003: The Decoy | 2026-12-01 |
 | [067](strips/067-the-passenger/) | Request Log 004: The Passenger | 2026-12-03 |
+| [068](strips/068-the-blockage/) | Request Log 005: The Blockage | 2026-12-06 |
 
 ## Snax Go Log
 
