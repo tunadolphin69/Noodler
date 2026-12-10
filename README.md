@@ -27,6 +27,7 @@ Strips written from requests tagged to the account, in the order posted.
 | [067](strips/067-the-passenger/) | Request Log 004: The Passenger | 2026-12-03 |
 | [068](strips/068-the-blockage/) | Request Log 005: The Blockage | 2026-12-06 |
 | [069](strips/069-the-watch-party/) | Request Log 006: The Watch Party | 2026-12-08 |
+| [070](strips/070-the-school-pickup/) | Request Log 007: The School Pickup | 2026-12-10 |
 
 ## Snax Go Log
 
