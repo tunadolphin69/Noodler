@@ -28,6 +28,9 @@ Strips written from requests tagged to the account, in the order posted.
 | [068](strips/068-the-blockage/) | Request Log 005: The Blockage | 2026-12-06 |
 | [069](strips/069-the-watch-party/) | Request Log 006: The Watch Party | 2026-12-08 |
 | [070](strips/070-the-school-pickup/) | Request Log 007: The School Pickup | 2026-12-10 |
+| [076](strips/076-laser-cats/) | Request Log 013: Laser Cats | 2026-12-19 |
+| [077](strips/077-inaccessible/) | Request Log 014: Inaccessible | 2026-12-19 |
+| [078](strips/078-eight-men/) | Request Log 015: Eight Men | 2026-12-19 |
 
 ## Snax Go Log
 
